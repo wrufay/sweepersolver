@@ -1,6 +1,7 @@
 # markdown files
 CLAUDE.md
 CONTEXT.md
+LOG.md
 
 # build output
 build/
