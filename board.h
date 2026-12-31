@@ -22,7 +22,8 @@ public:
     Board(int rows, int cols);
 
     // member functions
-    void printBoard() const;
+    void printBoard() const; // prints the board
+    void addMines(); // adds mines to a board
 };
 
 #endif

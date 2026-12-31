@@ -3,8 +3,13 @@
 using namespace std;
 
 int main() {
-    // define new board
+    // define new board (on the stack)
     Board miniBoard(9, 9);
+
+    // add the mines
+    miniBoard.addMines();
+    
+    // print the board
     miniBoard.printBoard();
     return 0;
 }
