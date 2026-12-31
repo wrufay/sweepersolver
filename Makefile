@@ -3,7 +3,7 @@ CXXFLAGS = -std=c++17 -Wall -Wextra -g -MMD -MP
 
 SRCS = main.cpp board.cpp game.cpp solver.cpp
 OBJS = $(SRCS:%.cpp=build/%.o)
-TARGET = build/sweepnsolve
+TARGET = build/sweepersolver
 
 $(TARGET): $(OBJS)
 	$(CXX) $(CXXFLAGS) $^ -o $@
