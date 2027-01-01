@@ -4,7 +4,7 @@ using namespace std;
 
 int main() {
     // define new board (on the stack)
-    Board miniBoard(9, 9);
+    Board miniBoard(9, 9, 10);
 
     // add the mines
     miniBoard.addMines();

@@ -15,11 +15,12 @@ struct Tile {
 class Board {
     // private - fields. we use a vector to store the tiles because recall, size of vector is decided at runtime
     std::vector<std::vector<Tile>> grid; // list of rows, which is a grid.
+    int numMines;
 public:
     // TODO (stage 1): what does the rest of the program need to ask a Board to do?
 
     // constructor
-    Board(int rows, int cols);
+    Board(int rows, int cols, int numMines);
 
     // member functions
     void printBoard() const; // prints the board
